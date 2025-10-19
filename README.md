@@ -8,7 +8,7 @@ Este reposítório eu entreguei por falta de tempo, o link a seguir é do Full S
 
 O link anterior só foi front por algum motivo, esse é o back, só baixa ambos e bota tudo em uma pasta, o front coloca em uma pasta chamada Frontend:https://github.com/AOM180204/FullStackTrue
 
-assim:
+Assim:
 |__Fullstack
 |  |_Frontend
 |  |_backend
