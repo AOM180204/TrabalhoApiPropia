@@ -1,4 +1,4 @@
-Para usar, no console, use cd *path do diretório backend*
+Leia esse readme no modo código: para usar, vá no console, use cd *path do diretório backend*
 
 e use npm start
 
