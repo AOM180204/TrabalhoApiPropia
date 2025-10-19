@@ -1,4 +1,4 @@
-Leia esse readme no modo código: para usar, vá no console, use cd *path do diretório backend*
+Para usar, vá no console, use cd *path do diretório backend*
 
 e use npm start
 
@@ -7,7 +7,7 @@ no diretório do front, use ng serve
 Este reposítório eu entreguei por falta de tempo, o link a seguir é do Full Stack funcionando totalmente, upload feito poucas horas depois: https://github.com/AOM180204/ApiCompleta
 
 O link anterior só foi front por algum motivo, esse é o back, só baixa ambos e bota tudo em uma pasta, o front coloca em uma pasta chamada Frontend:https://github.com/AOM180204/FullStackTrue
-
+Leia esse parte a seguir no modo código, não no modo preview
 Assim:
 |__Fullstack
 |  |_Frontend
