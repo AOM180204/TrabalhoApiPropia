@@ -1,3 +1,9 @@
+Para usar, no console, use cd *path do diretório backend*
+
+e use npm start
+
+no diretório do front, use ng serve
+
 # Frontend
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.
