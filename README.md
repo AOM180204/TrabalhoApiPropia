@@ -27,7 +27,7 @@ Ao clicar em buscar: ele pega o id e procura, se o id for nulo, ele pega tudo, s
 Ao clicar em deletar: ele pega o id através do element da linha e procura um item no banco, se ele acha o item, ele deleta ele do banco
 Ao clicar em editar: ele pega o id da mesma foram que o botão de deletar, mas ele pega os items dos forms de nome, sexo, idade e espécie, esses são utilizados para criar um body para a requisição put
 
-Todos esses são fei
+Todos esses são feitos através de services e controllers
 
 # Frontend
 
